@@ -1,0 +1,12 @@
+name = "bili-comment-insight"
+main = "worker/index.js"
+compatibility_date = "2025-04-01"
+
+# 浏览器来源。GitHub Pages 的 origin 不包含仓库路径，例如 https://你的用户名.github.io
+# 留空时允许任意 *.github.io 以及 localhost。
+# [vars]
+# ALLOWED_ORIGINS = "https://你的用户名.github.io"
+
+# 不要把下面两项写进这个文件，用 wrangler secret put：
+# ACCESS_TOKEN    访问口令，页面上填写，不是模型 Key
+# LLM_PROFILES    模型列表 JSON，里面才放 apiKey

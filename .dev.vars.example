@@ -1,0 +1,3 @@
+ACCESS_TOKEN=换成一串只有你知道的口令
+ALLOWED_ORIGINS=http://localhost:5173,https://你的用户名.github.io
+LLM_PROFILES=[{"id":"glm","name":"GLM-5.3-Flash","baseUrl":"https://open.bigmodel.cn/api/paas/v4","model":"glm-5.3-flash","apiKey":"这里填模型 Key"}]
