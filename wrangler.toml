@@ -10,3 +10,4 @@ compatibility_date = "2025-04-01"
 # 不要把下面两项写进这个文件，用 wrangler secret put：
 # ACCESS_TOKEN    访问口令，页面上填写，不是模型 Key
 # LLM_PROFILES    模型列表 JSON，里面才放 apiKey
+ALLOWED_ORIGINS = ["https://tatartatarlia.github.io/bili-comment-insight/"]
